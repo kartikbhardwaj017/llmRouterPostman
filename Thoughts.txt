@@ -1,0 +1,76 @@
+LLM router -> it routes the request between multiple LLMs 
+From Application -> LLM 
+Coach is the application 
+
+
+API Interface  
+Request 
+
+{
+
+    SytemPrompt: String 
+    modelName?: String 
+    modelPerfernce: FASTEST, CHEAPEST, SMARTEST
+}
+
+Resposne 
+
+{
+
+    resposne: String 
+    tokensConsumed: Number
+ 
+
+}
+
+
+Router , that ranks the existing LLMS in the order of prefernce 
+
+
+StrategyToRank:   
+    Fastest First ,
+    Cheapest First ,
+    Smartest First. 
+
+
+
+Executor 
+  1. Take the request, Figure out the list of models
+  2. Execute the reqeust, if it fails go to next model in list, till it succeeds.
+  3. return the response 
+
+
+
+Edgecases 
+1. Modelname is not present in config, throw an error.
+2. When model is rate limited , go to next eligibile if there exists
+3. 
+
+
+
+Classifier 
+ uses the 
+ Input request body
+
+Output
+
+Array of models []
+
+
+
+
+
+
+Model {
+    name: 
+    Url:
+    AvgResponseTime: 
+    AverageCostperToken:
+    ReasongingLevel: 
+    rateLimits: 
+    apiKeys: [SecretNames ] 
+
+
+}
+
+

@@ -1,0 +1,14 @@
+{
+  "name": "llm-router-coach",
+  "version": "1.0.0",
+  "description": "Writing coach CLI starter (proofread, revise, score) routed through LLMRouter.",
+  "type": "module",
+  "bin": {
+    "coach": "index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}

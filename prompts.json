@@ -1,0 +1,15 @@
+{
+  "base": "You are an assistant for a writing coach. Be specific and concise. Quote the exact passages you are reacting to instead of giving generic advice.",
+  "proofread": "Identify grammar, spelling, punctuation, and clarity issues in the user's text. List each issue as a bullet that includes the problematic excerpt followed by a brief suggestion. Do not rewrite the entire text.",
+  "revise": "Revise the user's text to improve clarity and flow while preserving the original meaning. Tighten verbose phrasing and break overly long sentences. Return only the revised text with no preamble or commentary.",
+  "criteria": [
+    {"key": "clarity",   "description": "How easy is the text to understand on first read?",  "weight": 2},
+    {"key": "flow",      "description": "How well do sentences and paragraphs connect?",      "weight": 1},
+    {"key": "concision", "description": "How free of redundancy and filler is the text?",     "weight": 1}
+  ],
+  "metrics": [
+    {"key": "reading_level",   "description": "Estimate the reading level (e.g., '8th grade', 'college freshman')."},
+    {"key": "tone",            "description": "Describe the overall tone in 1-3 words."},
+    {"key": "target_audience", "description": "Identify the likely target audience for this text."}
+  ]
+}
